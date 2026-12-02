@@ -1,0 +1,6 @@
+{
+  "name": "SILAT AL DJAZAÏR — SILAT CORE & VOYAGEUR",
+  "description": "Système central d'exploitation SILAT CORE, terminal Smart Caisse et application client VOYAGEUR de l'opérateur touristique national privé SILAT AL DJAZAÏR (Mostaganem, 58 wilayas).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
